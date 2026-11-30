@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-11-30",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 292,
+  "theme": "coffee",
+  "content_markdown": "# The Slow Work of the Pour\n\n## Scripture\n\n\"Let us not become weary in doing good, for at the proper time we will reap a harvest if we do not give up.\" — Galatians 6:9\n\n## Reflection\n\nGood pour-over coffee refuses to be rushed. Water poured too fast floods the grounds, and the flavor runs thin. But poured slowly, in steady circles, the water lingers over the bed of coffee and draws out what the grounds have been holding all along. The wait is not wasted; it is the work.\n\nPaul knew something about that kind of patience. Writing to the Galatians, he names the quiet exhaustion that comes from doing good without seeing results—the months of faithfulness that feel invisible, the prayers that seem to evaporate. His counsel is not to try harder but to keep pouring. The harvest comes \"at the proper time,\" not ours.\n\nDiscipleship is mostly extraction. God places us over the slow drip of ordinary obedience—showing up, forgiving again, serving without applause—and draws out the character He's been steeping in us. The process is unhurried because the goal is not speed but depth. A rushed brew yields a shallow cup; a rushed faith yields a shallow soul.\n\nSo when the morning feels like nothing is happening, remember the pour. The water is moving even when you can't see it. The grounds are giving. And the One holding the kettle is not anxious about the timing.\n\n## Prayer\n\nFather, when we grow weary of doing good, teach us to trust Your pace. Keep us faithful in the slow work, and let the waiting deepen what You are forming in us. In Jesus' name, amen.\n\n## One-Line Application\n\nKeep pouring today; the harvest comes at the proper time.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
