@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-03",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 285,
+  "theme": "coffee",
+  "content_markdown": "# Slow Brew, Steady Heart\n\n## Scripture\n\n\"Be still, and know that I am God.\" — Psalm 46:10\n\n## Reflection\n\nGood pour-over coffee refuses to be rushed. Water too hot scorches the grounds; a pour too fast leaves the bed uneven and the cup thin. The best extraction comes slowly—steady, patient, deliberate. Stillness, it turns out, is not passive. It is the condition for flavor.\n\nPsalm 46:10 lands in a world of roaring nations and shaking mountains, and God does not shout louder. He says, *Be still.* Stillness here is not emptiness but attention—the settled posture of a heart that knows who is holding everything together. Like water meeting grounds, knowing God happens over time, not in a single frantic pour.\n\nMost of us live in the rush. We skim Scripture between notifications, pray in fragments, and wonder why our faith tastes weak. But discipleship is an extraction, not an instant mix. It asks for unhurried mornings, honest silence, and the willingness to let truth steep until it changes us. The aroma of a life rooted in God rarely comes from one dramatic moment; it rises slowly from daily, ordinary faithfulness.\n\nSo before the day demands its pace, let your heart settle. Let the noise drain. Let His presence do its slow, warming work. You cannot hurry the brew without losing the cup—and you cannot hurry knowing God without missing Him.\n\n## Prayer\n\nFather, quiet our restless hearts. Teach us to be still before You, to linger in Your presence rather than rush past it. Slow us down enough to know You deeply, and let that knowing shape everything we do today. Amen.\n\n## One-Line Application\n\nStart today with five unhurried minutes in God's presence.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
