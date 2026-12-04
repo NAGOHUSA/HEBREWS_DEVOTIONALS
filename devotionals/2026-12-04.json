@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-04",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 299,
+  "theme": "coffee",
+  "content_markdown": "# Slow Extraction, Deep Grace\n\n## Scripture\n\n\"He has made everything beautiful in its time. He has also set eternity in the human heart.\" — Ecclesiastes 3:11\n\n## Reflection\n\nGood pour-over coffee cannot be rushed. Pour the water too fast and it channels straight through the grounds, leaving a thin, sour cup. The grounds need time—a slow, steady bloom, a patient spiral of water—so the flavor can actually extract. The wait isn't wasted. It's the work.\n\nWe tend to treat our spiritual lives the same way we treat a hurried morning: dump the water, grab the mug, move on. But Scripture keeps telling a slower story. Ecclesiastes insists that God \"has made everything beautiful in its time\"—not in our time, not on our schedule. The eternity He set in our hearts is a longing that maturing takes years to meet. Roasting transforms a green, grassy bean through sustained heat; so God uses sustained seasons—ordinary Tuesdays, unanswered prayers, quiet obedience—to draw out what He's putting in us.\n\nThe temptation is to skip the bloom, to demand instant maturity, instant answers, instant fruit. But discipleship is extraction, not instant coffee. It asks us to stay at the counter, to let the water move slowly through the grounds, to trust that the One who began a good work is patient with the process. This morning, before you rush the brew, let the waiting preach. God is not slow; He is thorough. And what He's extracting in you will be worth the cup.\n\n## Prayer\n\nFather, teach us to wait on Your timing. Slow our hurried hearts, and let the ordinary seasons of obedience draw out the character You are forming in us. We trust Your patient work. Amen.\n\n## One-Line Application\n\nLet today's waiting become worship—trust God's slow, thorough work in you.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
