@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-05",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 298,
+  "theme": "coffee",
+  "content_markdown": "# The Aroma of a Changed Heart\n\n## Scripture\n\n\"May my prayer be set before you like incense; may the lifting up of my hands be like the evening sacrifice.\" — Psalm 141:2\n\n## Reflection\n\nEvery morning, coffee begins with surrender. The bean must be ground, the water heated, the grounds fully given over to the pour. Extraction is not a passive act—it takes patience and trust. But once the water passes through, something invisible becomes unmistakable: the aroma fills the room. No one needs to explain it. You simply know coffee is near.\n\nThat is what prayer does in us and through us. When we surrender our morning—our thoughts, our plans, our worries—to God, we are like grounds yielding to hot water. It may feel like a small, hidden offering. But the Lord takes our quiet prayers and turns them into something the people around us can sense. The aroma of a life rooted in Christ is not manufactured performance; it is the natural result of what has been steeped in His presence.\n\nNotice: the verse doesn't say \"may my prayer be impressive.\" It says \"set before you.\" The psalmist simply places it on the altar and leaves it there. That is the whole work of prayer—showing up, offering what we have, and trusting God with the extraction. Some mornings the brew is rich and clear. Others, we barely get the words out. Both are accepted. The aroma comes from the surrender, not the eloquence.\n\n## Prayer\n\nFather, we come as grounds before Your living water. Take our scattered morning thoughts and hidden offerings, and let our prayers rise to You like incense. Make our lives fragrant with Your presence today. Amen.\n\n## One-Line Application\n\nBegin today by surrendering one small prayer—and let God release the aroma.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
