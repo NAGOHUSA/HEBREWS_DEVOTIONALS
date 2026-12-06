@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-06",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 310,
+  "theme": "coffee",
+  "content_markdown": "# The Roast That Changes Us\n\n## Scripture\n\n\"Consider it pure joy, my brothers and sisters, whenever you face trials of many kinds, because you know that the testing of your faith produces perseverance.\" — James 1:2–3\n\n## Reflection\n\nRaw coffee beans are dense, green, and unremarkable. They smell faintly of grass, not of the drink we love. What transforms them is heat—sustained, deliberate, unrelenting heat inside the roaster. The bean must lose moisture, crack, and darken before it ever becomes something worth pouring.\n\nJames doesn't pretend trials are pleasant. He calls them \"trials of many kinds\"—the slow Monday mornings, the diagnosis, the friendship that strains. But he names what heat does: it produces perseverance, a settled endurance that cannot be manufactured any other way. You cannot rush a roast. Turn the temperature too high and the outside scorches while the inside stays green. God is not in a hurry with us. He applies warmth patiently, in His timing, until the flavor He intends is drawn out.\n\nNotice also what the roaster does *not* do. He doesn't abandon the bean to the flame. He watches, listens for the crack, adjusts. The same is true of us. Your present difficulty is not evidence of God's absence; it may be evidence of His attention. And like a bean that finally reaches the right roast, what feels like destruction is actually preparation—something that will one day be poured out for others.\n\nSo when the heat rises, don't despise the process. Ask instead: what is God drawing out of me right now?\n\n## Prayer\n\nFather, when the heat of life presses in, keep us from rushing what You are patiently forming. Give us endurance, trust Your timing, and let what You produce in us become a blessing poured out for others. Amen.\n\n## One-Line Application\n\nLet today's heat do its work—don't rush the roast.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
