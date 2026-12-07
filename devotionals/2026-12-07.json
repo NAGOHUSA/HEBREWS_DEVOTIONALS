@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-07",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 299,
+  "theme": "coffee",
+  "content_markdown": "# Slow Extraction, Deep Grace\n\n## Scripture\n\n\"But he said to me, 'My grace is sufficient for you, for my power is made perfect in weakness.'\" — 2 Corinthians 12:9\n\n## Reflection\n\nA good pour-over cannot be rushed. Pour the water too fast and it runs straight through the grounds, leaving a thin, sour cup. The flavor we want—rich, sweet, full—comes only when hot water sits with the coffee long enough to draw it out. Extraction takes patience. Pressure. Time.\n\nPaul begged God three times to remove his \"thorn.\" God didn't. Instead, God promised something better than relief: grace sufficient for the day, power made perfect in weakness. That's slow extraction. We want God to fix our weakness quickly—to remove the ache, resolve the conflict, heal the wound by morning. But God often works the way water works through coffee: slowly, thoroughly, drawing out what we couldn't taste otherwise.\n\nConsider your morning ritual. You grind, you wait, you pour in stages. You don't skip the bloom or the pause. Discipleship is that kind of patience with yourself and others. Sanctification isn't instant coffee. God is not in a hurry, and His grace doesn't evaporate under pressure—it concentrates. The very weakness you'd rather hide is often the ground where His strength steeps deepest.\n\nSo when today feels like too much, don't rush the process. Let grace sit with you. Let it draw out what only time and trust can extract. The cup He's brewing in you is worth the wait.\n\n## Prayer\n\nFather, we confess our impatience with weakness—ours and others'. Teach us to wait while Your grace extracts what only You can draw out. Make Your strength perfect in us today. In Jesus' name, amen.\n\n## One-Line Application\n\nDon't rush today's trial; let grace extract what only patience can.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
