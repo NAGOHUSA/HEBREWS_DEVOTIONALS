@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-08",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 301,
+  "theme": "coffee",
+  "content_markdown": "# Slow Brew, Deep Roots\n\n## Scripture\n\n“But blessed is the one who trusts in the LORD, whose confidence is in him. They will be like a tree planted by the water that sends out its roots by the stream.” — Jeremiah 17:7–8\n\n## Reflection\n\nGood coffee cannot be rushed. The bean is roasted slowly, the grounds bloom and steep, and the pour-over rewards patience as water moves through the bed a little at a time. Push the process and you get something thin and bitter. Wait on it, and the cup comes out rich and clear.\n\nJeremiah uses a different image for the same truth: a tree planted by water, roots reaching down to the stream. Its life doesn't come from frantic effort above ground but from what it draws below, quietly and steadily. That is what trust looks like in ordinary discipleship. We are tempted to rush our formation—to sprint through a quiet time, to demand instant fruit, to measure our walk by how quickly we feel changed. But roots grow in the dark, unseen, over seasons.\n\nSo consider your morning ritual. The kettle takes time. The grind takes attention. The steep takes waiting. Let that unhurried rhythm preach to you: God is not frantic, and he is not late. He is forming something deep in you that cannot be microwaved. Today, resist the urge to hurry your own growth. Show up, stay rooted, and let the Lord do the slow work of making you steady and fruitful.\n\n## Prayer\n\nFather, teach us to wait on you like a slow brew—rooted, patient, unhurried. Grow us deep where no one sees, and let our lives carry the rich flavor of your steady faithfulness. In Jesus' name, amen.\n\n## One-Line Application\n\nSlow down today and let God grow roots before fruit.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
