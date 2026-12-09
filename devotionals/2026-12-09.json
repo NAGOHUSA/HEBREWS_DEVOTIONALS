@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-09",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 308,
+  "theme": "coffee",
+  "content_markdown": "# The Slow Work of Extraction\n\n## Scripture\n\n“But the fruit of the Spirit is love, joy, peace, forbearance, kindness, goodness, faithfulness, gentleness and self-control.” — Galatians 5:22–23\n\n## Reflection\n\nGood coffee cannot be rushed. Hot water meets ground beans, and flavor moves out slowly—extraction by extraction. Pour too fast and the cup turns thin and sour; never pour at all and it stays dry and lifeless. The same is true of the fruit of the Spirit. Love, joy, peace, patience—none of these are brewed by force. They are extracted over time through ordinary mornings of obedience, small choices repeated until they become character.\n\nWe often want the finished cup without the steeping. We pray for patience, then resent the very circumstances God uses to grow it. But consider the roast: heat does not destroy the bean; it develops what was already inside. So the Spirit works in us through pressure and waiting, drawing out what God has planted, not manufacturing something foreign to us. Sanctification is less like a switch and more like a slow pour-over—steady, attentive, unhurried.\n\nThere is also the daily ritual. We do not brew once and drink forever; we return each morning. So discipleship is a rhythm, not a single event. Some days the cup tastes bitter and we cannot see growth. But the Master Brewer is not discouraged by a slow extraction. He knows what the bean can become. Let us not despise small, faithful mornings. The aroma of a life shaped by the Spirit is noticed by others long before we recognize it ourselves.\n\n## Prayer\n\nFather, brew in us the fruit of Your Spirit. Give us patience in the slow work of becoming like Jesus, and faithful hearts that return to You each morning. Amen.\n\n## One-Line Application\n\nLet today’s small, faithful choices become the slow extraction of Christlike character.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
