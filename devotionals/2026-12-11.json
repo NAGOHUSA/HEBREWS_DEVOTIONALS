@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-11",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 311,
+  "theme": "coffee",
+  "content_markdown": "# The Aroma of a Living Sacrifice\n\n## Scripture\n\n“Therefore, I urge you, brothers and sisters, in view of God’s mercy, to offer your bodies as a living sacrifice, holy and pleasing to God—this is your true and proper worship.” — Romans 12:1\n\n## Reflection\n\nThere is a moment in roasting coffee when the beans begin to smell like what they will become. Before the first crack, before the pour-over, before the crema settles on the cup, heat draws out what was always there, hidden inside the raw green seed. Roasting is not decoration. It is transformation under pressure.\n\nPaul uses the language of offering to describe discipleship. A living sacrifice is not a dramatic, once-and-done gesture. It is the slow, daily surrender of a body—time, attention, energy, ordinary hours—into the hands of a God whose mercies are already ours. Notice the order: mercy comes first. We do not roast ourselves to earn God’s love; we offer ourselves because His love has already reached us.\n\nThink of your morning brew. The grind is honest work. The extraction takes patience. The aroma fills a room whether or not anyone is watching. So it is with a life offered to God. Worship is not confined to Sunday songs; it rises from how we answer emails, fold laundry, listen to a spouse, or offer grace to a difficult coworker. Even the small, unglamorous moments become fragrant when placed on the altar. The question is not whether your life has an aroma, but what kind of aroma it is—and to whom you are pouring it out.\n\n## Prayer\n\nFather, we offer our ordinary bodies to You today—our hands, our hours, our attention. Thank You for mercies that come before our offering. Let our lives rise like a pleasing aroma, poured out for Your glory. Amen.\n\n## One-Line Application\n\nOffer one ordinary moment today as worship.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
