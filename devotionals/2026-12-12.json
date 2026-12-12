@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-12",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 266,
+  "theme": "coffee",
+  "content_markdown": "# The Roast That Changes Us\n\n## Scripture\n\n\"And we all, who with unveiled faces contemplate the Lord's glory, are being transformed into his image with ever-increasing glory, which comes from the Lord, who is the Spirit.\" — 2 Corinthians 3:18\n\n## Reflection\n\nGreen coffee beans smell like nothing much—grassy, faint, unremarkable. The transformation happens in the roast. Heat draws out oils and sugars, and what was plain becomes fragrant and complex. The bean doesn't roast itself; it yields to the flame.\n\nPaul says we are \"being transformed\" into Christ's image. The Greek verb is passive and ongoing—something done to us, not by us, and never finished this side of heaven. Sanctification is a roast, not a recipe. We don't manufacture our own aroma; we submit to the heat of ordinary days—unanswered prayers, unremarkable faithfulness, the slow work of confession—and the Spirit draws out what was always meant to be there.\n\nNotice the process is gradual. Beans roasted too fast turn bitter outside and raw within. God is patient with us. He doesn't rush the extraction of Christlikeness, and He doesn't abandon the batch halfway. Some mornings we feel the heat and wonder what's burning. But the Roaster knows the profile He's after, and He never scorches what He intends to serve.\n\n## Prayer\n\nFather, thank You for the patient heat of Your Spirit. We yield to Your roasting work today—draw out Your likeness in us, slow and sure, and keep us from resisting what You are forming. In Jesus' name, amen.\n\n## One-Line Application\n\nLet today's small heat do its slow, faithful work in you.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
