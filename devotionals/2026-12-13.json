@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-13",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 282,
+  "theme": "coffee",
+  "content_markdown": "# The Slow Work of Extraction\n\n## Scripture\n\n“But the fruit of the Spirit is love, joy, peace, forbearance, kindness, goodness, faithfulness, gentleness and self-control.” — Galatians 5:22–23\n\n## Reflection\n\nGood coffee cannot be rushed. The beans are roasted slowly, the water heated to the right temperature, the grounds given time to bloom and release what is inside them. Pour too fast, and you get a thin, sour cup—water that passed through without really taking anything with it.\n\nThe fruit of the Spirit grows the same way. Paul doesn't describe these qualities as achievements we manufacture by force of will, but as fruit—something that ripens over time as we stay rooted in Christ. Love, patience, gentleness: these aren't extracted by pressure. They seep out slowly when we remain in the presence of God long enough for His character to saturate us.\n\nMost of us live at a pour-over pace that's far too fast. We want instant holiness, a quick fix for our impatience, an immediate answer to our short tempers. But the Spirit works like a slow brew—steady, patient, unhurried. He uses ordinary mornings, unremarkable faithfulness, and repeated small obediences to draw out what He is growing in us.\n\nSo maybe the question isn't \"How do I become more patient today?\" but \"Am I staying long enough with Jesus for patience to steep?\" Fruit takes time. Let the Spirit finish the brew.\n\n## Prayer\n\nFather, slow us down. Keep us close to You long enough for Your fruit to ripen in us. We trust Your patient work, even when we can't see it yet. In Jesus' name, amen.\n\n## One-Line Application\n\nStay with Jesus long enough today for His fruit to steep.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
