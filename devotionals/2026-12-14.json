@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-14",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 298,
+  "theme": "coffee",
+  "content_markdown": "# The Slow Work of Roasting\n\n## Scripture\n\n\"Consider it pure joy, my brothers and sisters, whenever you face trials of many kinds, because you know that the testing of your faith produces perseverance.\" — James 1:2–3 (NIV)\n\n## Reflection\n\nGreen coffee beans smell of nothing much—grassy, faint, forgettable. Only heat changes that. Roasting is not gentle; it is sustained, deliberate pressure, and the bean surrenders its raw self to become something rich and fragrant. James tells us the same is true of faith. Trials are not pleasant, but they are not pointless either. They are the heat that develops what God has already placed in us.\n\nNotice that roasting takes time and attention. A roaster watches color, listens for the first crack, and pulls the beans at exactly the right moment—too soon and the flavor is flat, too long and it turns bitter. God is not careless with your season of testing. He is not absent in the heat; He is watching, timing, extracting something from your faith that ease could never produce.\n\nOur part is not to rush the process or to escape it, but to remain in it with open hands. We can still pray honestly about how hard it is. Yet we can also ask what God is forming in us. Perseverance is not gritting our teeth alone; it is trusting the Roaster while the heat does its quiet work. Tomorrow's cup is being prepared in today's fire.\n\n## Prayer\n\nFather, we trust You in the heat of this season. Keep us from rushing Your work or fleeing Your hand. Form in us the perseverance You promise, and let our faith become fragrant to those around us. In Jesus' name, amen.\n\n## One-Line Application\n\nStay in the heat—God is roasting perseverance into your faith.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
