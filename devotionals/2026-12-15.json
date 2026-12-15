@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-15",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 275,
+  "theme": "coffee",
+  "content_markdown": "# God Brews Slow, We Pour Fast\n\n## Scripture\n\n\"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.\" — Galatians 5:22–23\n\n## Reflection\n\nGood coffee cannot be rushed. Green beans must be roasted slowly, rested, then ground and brewed with measured patience. Pour too fast and the water races past the grounds, leaving a thin, sour cup. God's work in us follows the same rhythm. The fruit of the Spirit is not extracted by force; it steeps over time as we abide in Christ.\n\nWe often want instant maturity—a quick fix for impatience, a same-day answer for anxiety. But sanctification is more like a slow pour-over than a drive-through. Each morning, the Spirit pours grace over our circumstances, and what rises is love, joy, peace, patience. The pressure of trials is not punishment; it is the brewing process that draws out what God has already placed within us.\n\nNotice the order in Paul's list: love first, self-control last. Fruit grows from the inside out. So do not despise the waiting. The beans are being roasted, the water is heating, and the aroma of Christ is forming in you. Faithfulness is brewed daily, not manufactured in a moment. Let the Lord set the pace. Drink slowly. Taste and see that He is good.\n\n## Prayer\n\nFather, thank You for the patient work of Your Spirit in us. Brew Your fruit in our lives slowly and deeply. Keep us from rushing what You are forming. In Jesus' name, amen.\n\n## One-Line Application\n\nLet God set the brew time; drink His fruit slowly today.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
