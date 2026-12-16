@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-16",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 280,
+  "theme": "coffee",
+  "content_markdown": "# Slow Extraction, Full Flavor\n\n## Scripture\n\n\"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.\" — Galatians 5:22–23\n\n## Reflection\n\nGood coffee cannot be rushed. Grind too fine and the water stalls; pour too fast and the cup tastes thin and sour. The sweetness only comes when hot water meets grounds and stays long enough to draw out what's hidden inside. Extraction is a work of patience.\n\nPaul describes the Spirit's fruit the same way—not as a list to manufacture, but as something drawn out of us over time by the Spirit's patient work. We don't produce love or gentleness by clenching our teeth. We submit to the process: abide in Christ, stay under the heat of His Word, let the Spirit steep in us through ordinary mornings, slow obedience, and unglamorous faithfulness.\n\nNotice how many of these fruits require time to show. Patience cannot be seen in an instant. Faithfulness is proven across seasons. Self-control grows through small, repeated choices no one applauds. Like a pour-over, discipleship asks us to slow down and let the water do its work.\n\nSo tomorrow, when the kettle boils and the aroma rises, let it remind you: God is not in a hurry with you. He is extracting something beautiful, and the flavor is worth the wait.\n\n## Prayer\n\nFather, thank You for Your patient work in us. Slow us down, keep us close to Christ, and draw out the fruit of Your Spirit in our lives. We trust Your timing. In Jesus' name, amen.\n\n## One-Line Application\n\nLet the Spirit steep in you today—don't rush the process.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
