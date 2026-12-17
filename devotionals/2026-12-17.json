@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-17",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 309,
+  "theme": "coffee",
+  "content_markdown": "# Slow Brew, Deep Roots\n\n## Scripture\n\n\"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.\" — Galatians 5:22–23\n\n## Reflection\n\nGood coffee cannot be rushed. Green beans must be roasted slowly enough for sugars to caramelize without scorching. Grounds need time to bloom—hot water first, a patient pause while carbon dioxide escapes—before the full extraction can happen. Pour too fast and you get a thin, sour cup; pour too slow and it turns bitter. The craft is in the waiting.\n\nPaul describes the fruit of the Spirit the same way: love, joy, peace, patience. These are not traits we manufacture by force of will. They are what emerges when the Spirit's work has time to extract something true from deep within us. Notice that patience appears in the list itself—the fruit requires the very thing it produces.\n\nWe live in a culture of instant everything: instant coffee, instant answers, instant spiritual growth. But discipleship is a slow pour. Morning prayer, unhurried Scripture, quiet confession—these are the bloom and the steep. The roasting happens in seasons of difficulty, where God's heat draws out what we didn't know was there.\n\nSo don't despise the slow mornings. Don't panic when the cup tastes weak. The Spirit is not finished extracting. Faithfulness, gentleness, self-control—these ripen over years, not minutes. Let the water pass through slowly. Let God do the work He does best: turning raw, ordinary lives into something warm and nourishing.\n\n## Prayer\n\nFather, slow us down. Teach us to wait on Your Spirit's work in us rather than forcing our own. Extract from our lives the fruit only You can grow, and make us patient with the process. In Jesus' name, amen.\n\n## One-Line Application\n\nLet today's quiet moments steep; don't rush what God is brewing.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
