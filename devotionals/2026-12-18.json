@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-18",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 297,
+  "theme": "coffee",
+  "content_markdown": "# Slow Brew, Deep Roots\n\n## Scripture\n\n\"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.\" — Galatians 5:22–23\n\n## Reflection\n\nGood coffee cannot be rushed. Green beans must be roasted slowly enough for sugars to caramelize without scorching. Grounds need the right water temperature and a steady pour — too fast and the extraction is thin and sour; too slow and it turns bitter. The best cup rewards patience, attention, and the willingness to let the process unfold.\n\nPaul describes the fruit of the Spirit the same way: not instant results but a slow extraction of Christ's life within us. Love, joy, peace, patience — these don't appear because we grit our teeth harder. They emerge as we stay rooted in the Vine, letting the Holy Spirit work through the ordinary pressures of each day. A difficult coworker becomes the hot water that draws out gentleness. A delayed answer to prayer becomes the bloom phase where faithfulness quietly develops.\n\nWe often want discipleship to be a fast espresso shot — quick, intense, immediate. But God seems to prefer the pour-over method: steady, deliberate, requiring our presence. The fruit ripens in seasons, not seconds. If today feels slow or uneventful, you may be in the extraction phase. God is not idle; He is brewing something that will nourish others when it's finally poured out.\n\n## Prayer\n\nFather, thank You for Your patient work in us. Slow us down to receive what You are forming. Let Your Spirit extract love, joy, and peace from our ordinary days, and pour us out for others. In Jesus' name, amen.\n\n## One-Line Application\n\nLet today's small faithfulness be the slow pour God uses to shape your character.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
