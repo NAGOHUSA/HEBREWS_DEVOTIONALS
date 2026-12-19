@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-19",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 239,
+  "theme": "coffee",
+  "content_markdown": "# God Brews Slowly\n\n## Scripture\n\n\"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.\" — Galatians 5:22–23\n\n## Reflection\n\nGood coffee cannot be rushed. Green beans must be roasted, rested, then ground and brewed. Push the extraction too fast and you get sour, watery coffee; too slow and it turns bitter. The right cup comes from patient heat and steady time.\n\nThe fruit of the Spirit grows the same way. Patience, kindness, and self-control are not instant. They are extracted slowly through daily obedience: the interrupted morning, the difficult coworker, the apology you'd rather avoid. God is not in a hurry with us. He lets the heat of ordinary life draw out what He has placed inside us, drop by drop.\n\nThis season of Advent reminds us that waiting is not wasted. God prepared His Son for centuries before the fullness of time. He is unhurried and faithful, and He is not frustrated by slow growth in you. So don't measure your spiritual life by the speed of your morning brew. Measure it by the One who tends the fire.\n\n## Prayer\n\nFather, thank You for Your patience with us. Slow us down, and let Your Spirit extract Your fruit from our lives, drop by drop, for Your glory. Amen.\n\n## One-Line Application\n\nLet God brew His fruit in you slowly and faithfully today.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
