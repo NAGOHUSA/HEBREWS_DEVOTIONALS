@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-20",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 315,
+  "theme": "coffee",
+  "content_markdown": "# Slow Roast, Deep Aroma\n\n## Scripture\n\n\"Let your speech always be gracious, seasoned with salt, so that you may know how you ought to answer each person.\" — Colossians 4:6 (ESV)\n\n## Reflection\n\nCoffee begins green and hard, with nothing to offer the cup. Only after the slow roast does the bean give up its hidden aroma. Heat draws out what was always there, but only in time. The same is true of our words. We are quick to pour out whatever is on the surface, yet gracious speech is not instant. It is a slow extraction, drawn from a heart that has been warmed by Scripture and by prayer.\n\nNotice that the roast is not the bean's own work. It is surrendered to the process. We do the same when we let God's Word sit in us through the week, not just on Sunday morning, until its flavor seasons how we answer the difficult coworker, the hurting friend, the spouse who is tired. A pour-over teaches patience: the water must come slowly, evenly, or the coffee turns bitter. So our speech, released too fast, scalds. Released in grace, it comforts.\n\nAnd the aroma is never for our own enjoyment alone. A good brew fills a room before anyone takes a sip. Our words do the same. They drift to the people around us, carrying either the sharpness of the grind or the warmth of Christ. Ask yourself: what did my words leave in the air today? Then let the next cup remind you to brew slowly.\n\n## Prayer\n\nFather, roast our hearts slowly in Your Word, so that our speech carries grace and not bitterness. Teach us to pour out our words with patience, and let the aroma of Christ linger wherever we speak. In Your Son's name, amen.\n\n## One-Line Application\n\nLet your words steep in grace before you pour them out.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
