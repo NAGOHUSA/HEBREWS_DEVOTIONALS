@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-21",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 315,
+  "theme": "coffee",
+  "content_markdown": "# Slow Brew, Steady Light\n\n## Scripture\n\n\"You are the light of the world. A city set on a hill cannot be hidden. Neither do people light a lamp and put it under a bowl. Instead they put it on its stand, and it gives light to everyone in the house.\" — Matthew 5:14–15\n\n## Reflection\n\nGood coffee cannot be rushed. Green beans are roasted slowly, rested, then ground and bloomed with hot water; the first pour wakes the grounds before the real extraction begins. Hurry the process and you get sour, thin coffee. The same is true of light.\n\nJesus tells His followers they are the light of the world—not a flashlight clicked on for special occasions, but a city on a hill, steady and visible. Light does not strain to shine. It simply burns where it is placed. Yet we often treat our witness like instant coffee: a quick word, a rushed kindness, a Sunday smile, expecting immediate results. But discipleship is more like a pour-over. It takes patience, attention, and the slow work of the Spirit extracting Christ's character from us over time.\n\nNotice that light is most useful when it stays on its stand—when we remain where God has placed us: the kitchen table, the office desk, the school pickup line. Our job is not to manufacture the light but to let it burn faithfully through ordinary, unhurried obedience. Aroma fills a room before anyone takes a sip; so a quiet, consistent life draws others toward the Source. Let the brewing take the time it needs.\n\n## Prayer\n\nFather, thank You for the patient work of Your Spirit in us. Slow us down, keep us faithful in small places, and let Your light shine through our ordinary days so others may see You. In Jesus' name, amen.\n\n## One-Line Application\n\nStay where God placed you and let His light brew slowly.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
