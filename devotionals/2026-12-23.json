@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-23",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 311,
+  "theme": "coffee",
+  "content_markdown": "# Slow Brew, Deep Roots\n\n## Scripture\n\n\"But blessed is the one who trusts in the Lord, whose confidence is in him. They will be like a tree planted by the water that sends out its roots by the stream.\" — Jeremiah 17:7–8\n\n## Reflection\n\nGood coffee cannot be rushed. Roasted beans need rest before they're ground; grounds need a slow, even pour so hot water can pass through and draw out what matters. Pour too fast, and you get a thin, sour cup—water sliding past the grounds without truly meeting them. The same is true of our walk with God. We live in a culture of instant everything: quick answers, fast fixes, hurried quiet times squeezed between notifications. But Jeremiah describes the blessed life as a tree with roots reaching down to the stream—not a plant that blooms overnight, but one that drinks slowly and steadily, even in drought.\n\nDiscipleship is a slow extraction. God often works through the ordinary, unhurried means of grace: Scripture read again and again, prayer that returns to the same requests, worship that steadies the heart, community that knows us over years. These are the steady pours that draw out faith, patience, and endurance. When life feels dry, the roots we've grown in secret seasons are what keep us green. So don't despise the waiting. Let your morning ritual remind you: the deepest nourishment comes not from a single gush, but from a patient, faithful pour. Trust the Lord with your timing. He is not in a hurry, and He is not finished with you.\n\n## Prayer\n\nFather, teach us to slow down and trust Your timing. Like roots by the stream, let us draw deeply from You each day, so our faith stays green in every season. In Jesus' name, amen.\n\n## One-Line Application\n\nBrew slowly today—give God unhurried time to nourish your roots.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
