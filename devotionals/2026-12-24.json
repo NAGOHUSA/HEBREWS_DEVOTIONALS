@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-24",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 323,
+  "theme": "coffee",
+  "content_markdown": "# Slow Extraction, Faithful Presence\n\n## Scripture\n\n\"Let your speech always be gracious, seasoned with salt, so that you may know how you ought to answer each person.\" — Colossians 4:6 (ESV)\n\n## Reflection\n\nGood coffee cannot be rushed. Grind too coarse and the water runs straight through, leaving a thin, sour cup. Grind too fine and the brew chokes, bitter and stalled. The sweetness comes from the right pace — water moving steadily through the grounds, drawing out what is good without forcing what was never meant to come.\n\nPaul tells the Colossians to season their speech with salt, and the image is close to the same lesson. Our words carry flavor, and the flavor depends on how we let them steep. When we answer someone in a hurry — a sharp reply to a spouse, a clipped text to a coworker — we extract only the surface, and it tastes of impatience. But when we slow down, listen first, and let the situation settle before we speak, something richer comes through: grace, gentleness, truth that actually nourishes.\n\nConsider the morning ritual. You don't slam the kettle and hope for the best; you wait for the bloom, watch the pour, let the coffee tell you when it's ready. Discipleship works the same way. The Spirit is not in a rush, and He often asks us to let His word steep in us before we pour it out onto others. A patient pause before answering is not weakness — it's extraction done well. Ask yourself today: am I brewing my words in a hurry, or am I giving grace time to come through?\n\n## Prayer\n\nFather, slow our hearts and our tongues. Teach us to listen before we speak, and to let Your grace steep in us so that our words nourish rather than wound. In Jesus' name, amen.\n\n## One-Line Application\n\nPause before you pour — let grace steep in your words.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
