@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-25",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 323,
+  "theme": "coffee",
+  "content_markdown": "# Grace Poured Out, Not Earned\n\n## Scripture\n\n\"For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.\" — Ephesians 2:8–9\n\n## Reflection\n\nConsider the morning pour-over. The barista doesn't coax the water into the grounds by effort or technique alone — the extraction happens because the water is *given*. Hot water is poured, and slowly, patiently, it draws out what the grounds already contain. Nothing in the coffee creates itself. The flavor was there all along, waiting to be released.\n\nThat is the shape of grace. We are not the ones who generate our own salvation by grinding harder or brewing longer. God pours Himself into us — through the Word, through prayer, through the quiet rituals of ordinary days — and what emerges is His work, not ours. The crema on top isn't a trophy we earned; it's simply the evidence that something real has been extracted.\n\nBut notice this: grace doesn't leave us passive. A pour-over still requires the grounds to be present, the vessel to be open, the ritual to be practiced. Our part is not to manufacture the brew but to *receive* it — to show up, to be still, to let the water of God's kindness pass through us. Faith is that posture of openness. It is not a performance; it is a response.\n\nOn this Christmas morning, remember that the gift has already been poured. You don't need to prove yourself worthy of it. You only need to lift the cup.\n\n## Prayer\n\nLord, thank You for grace we could never brew ourselves. Help us receive Your gift with open hands and grateful hearts, and let what You pour into us flow out to others. Amen.\n\n## One-Line Application\n\nStop trying to earn what God has already poured; receive it and share it.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
