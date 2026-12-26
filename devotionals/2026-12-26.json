@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-26",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 302,
+  "theme": "coffee",
+  "content_markdown": "# Slow Roast, Steady Heart\n\n## Scripture\n\n\"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.\" — Galatians 5:22–23 (ESV)\n\n## Reflection\n\nCoffee cannot be rushed. Green beans have no aroma worth drinking; the flavor is locked inside, waiting. Roasting is a slow, attentive work—heat applied steadily, the roaster watching, listening for the first crack, knowing that too much fire scorches and too little leaves the bean raw and hollow. Only after the roast, after the rest, after the grind and the pour, does the cup give what was always there.\n\nThe fruit of the Spirit grows the same way. Paul doesn't say we manufacture patience by gritting our teeth; he says the Spirit produces it, the way heat draws out what's hidden in the bean. Our part is not to force the flavor but to stay in the fire. That means remaining in prayer when answers are slow, staying kind in the conversation that tests us, letting God's Word steep in us through ordinary mornings rather than demanding instant results.\n\nMost of us want discipleship to be a quick brew—one devotional, one breakthrough, done. But God is patient with the process. He is not frustrated by green beans. He knows the roast takes time, and He is faithful to finish it. So let the morning cup remind you: what God is forming in you is already there, being drawn out slowly, and the aroma will come.\n\n## Prayer\n\nFather, we confess our impatience with Your slow work in us. Keep us in the fire, steady and attentive, trusting You to draw out the fruit You have already planted. In Jesus' name, amen.\n\n## One-Line Application\n\nStay in the slow roast; let the Spirit draw out the flavor.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
