@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-27",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 266,
+  "theme": "coffee",
+  "content_markdown": "# Slow Roast, Deep Roots\n\n## Scripture\n\n\"Be still, and know that I am God.\" — Psalm 46:10\n\n## Reflection\n\nA good roast is not hurried. Green beans take their time moving through heat, developing flavor slowly, and any roaster will tell you that rushing the process leaves the cup sharp and unfinished. The same is true of our souls. We live in a culture that prizes speed—quick answers, instant results, constant motion—yet God rarely works at our pace. He forms character in the slow, unglamorous spaces: the quiet morning, the waiting season, the unanswered prayer. Psalm 46:10 does not say \"be efficient and know that I am God.\" It says *be still*. The Hebrew word carries the sense of letting go, of releasing our grip on control. Stillness is not passivity; it is trust expressed through posture. Like a pour-over that requires patient, steady pouring, our relationship with God deepens when we stop forcing outcomes and simply remain present to Him. This week, consider where you are rushing. Is there a decision you are pressing, a relationship you are trying to fix on your own timeline? God invites you to slow down, to let His presence steep in your life like coffee blooming in hot water—gradually, thoroughly, and with a richness that cannot be manufactured by haste.\n\n## Prayer\n\nFather, teach us to be still before You. Quiet our restless hearts and slow our hurried hands, that we may know You deeply and trust Your timing in all things. Amen.\n\n## One-Line Application\n\nPause for five unhurried minutes with God before your first task today.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
