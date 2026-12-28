@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-28",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 316,
+  "theme": "coffee",
+  "content_markdown": "# The Slow Work of Extraction\n\n## Scripture\n\n\"Let your speech always be gracious, seasoned with salt, so that you may know how you ought to answer each person.\" — Colossians 4:6 (ESV)\n\n## Reflection\n\nGood coffee is not made in a hurry. The beans must first be roasted—heat applied slowly, patiently, transforming something hard and bitter into something rich. Then comes the grind, and only after that the pour: water moving through the grounds at the right pace, extracting what is good without forcing out what is harsh. Too fast, and you get sourness. Too hot, and you get bitterness. The coffee-maker's craft is largely a matter of restraint.\n\nPaul tells the Colossians that our speech should be \"seasoned with salt\"—not overwhelming, not bland, but carefully measured. He is describing the same kind of restraint. Gracious words are not accidental; they are the product of a life that has been through the slow work of God's roasting and refining. When someone speaks to us sharply, our first instinct is to brew a quick, hot reply. But wisdom invites us to pause, let the water cool, and consider what our words will extract from the moment.\n\nJesus said that out of the overflow of the heart the mouth speaks (Luke 6:45). So the question is not merely how we talk, but what has been steeping in us. If our hearts are filled with the Word, with prayer, with gratitude, then what pours out will carry that aroma. Discipleship is a daily ritual—small, unhurried, faithful—and over time it changes the flavor of everything we say.\n\n## Prayer\n\nFather, slow us down. Let Your Word steep in us until our words carry Your grace. Guard our mouths when we are pressed, and make us people whose speech refreshes rather than burns. In Jesus' name, amen.\n\n## One-Line Application\n\nBefore you speak today, pause and let grace finish brewing.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
