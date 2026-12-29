@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-29",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 295,
+  "theme": "coffee",
+  "content_markdown": "# Slow Roast, Deep Aroma\n\n## Scripture\n\n\"Be still, and know that I am God.\" — Psalm 46:10\n\n## Reflection\n\nCoffee cannot be rushed. Green beans pulled too quickly from the roaster stay grassy and sour; the sweetness only emerges through patient, even heat. In the same way, our souls are not transformed by hurry. Psalm 46:10 invites us to be still—not passive, but present—so that we can actually know God rather than merely think about Him.\n\nConsider your morning ritual. You grind the beans, heat the water, and pour slowly in circles. If you dump the whole kettle at once, the water channels through and the cup tastes thin and bitter. But a patient pour-over lets the water linger, drawing out what is good. God's work in us often looks like that slow extraction: a quiet verse read twice, a prayer prayed without distraction, a moment of silence before the day's noise begins.\n\nStillness is not an excuse for laziness; it is the posture of trust. The psalmist writes these words in the middle of a world shaking with conflict and fear. He is not telling us to ignore the chaos but to remember who holds it. When we pause to be still, we are not wasting time—we are letting the truth of God's presence steep into us, like water saturating grounds. The aroma of a life rooted in Him becomes noticeable to others, not because we announced it, but because it lingered.\n\n## Prayer\n\nFather, quiet our restless hearts. Teach us to be still before You, to let Your truth steep into our day. May our lives carry the aroma of Your presence. In Jesus' name, amen.\n\n## One-Line Application\n\nPause for five unhurried minutes today and let God's presence steep in you.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
