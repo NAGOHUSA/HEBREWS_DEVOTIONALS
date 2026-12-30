@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-30",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 295,
+  "theme": "coffee",
+  "content_markdown": "# Slow Roast, Deep Roots\n\n## Scripture\n\n\"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law.\" — Galatians 5:22–23\n\n## Reflection\n\nGreen coffee beans have everything they need inside them—but nothing drinkable yet. It takes heat, time, and pressure to develop the sugars and aromas that make a bean worth brewing. Roast too fast and the outside scorches while the center stays raw. The process cannot be rushed, only tended.\n\nPaul describes the fruit of the Spirit the same way: love, joy, peace, patience. These are not traits we manufacture by willpower but fruit that develops as we stay close to the heat of God's refining work. Notice that patience appears in the list—patience with others, yes, but also patience with our own slow growth. Sanctification is a roast, not a microwave. God is not in a hurry, and neither should we be.\n\nThis morning, as you wait for the water to heat and the coffee to bloom, let the ritual remind you that formation takes time. The aroma rising from your cup is evidence that heat has done its quiet work. In the same way, the small, repeated obediences of your week—the kind word, the withheld temper, the quiet prayer—are the aromatics of a life being transformed. You may not see the full extraction yet, but the Spirit is brewing something good in you.\n\n## Prayer\n\nFather, thank You for Your patient work in us. Teach us to wait on Your timing, to trust the slow roast of sanctification, and to let the fruit of Your Spirit deepen in us day by day. Amen.\n\n## One-Line Application\n\nLet your morning brew remind you: growth takes time, and God is patient.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
