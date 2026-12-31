@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2026-12-31",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 315,
+  "theme": "coffee",
+  "content_markdown": "# The Slow Work of the Roast\n\n## Scripture\n\n\"Being confident of this, that he who began a good work in you will carry it to completion until the day of Christ Jesus.\" — Philippians 1:6\n\n## Reflection\n\nGreen coffee beans smell of nothing much—grassy, faintly sweet. All the aroma we love is locked inside, waiting. It takes heat, time, and attention to draw it out. Roast too fast and the outside scorches while the inside stays raw. Roast too slow and the bean bakes flat. The roaster watches, listens for the first crack, and knows the bean is not finished when it looks done—it is finished when the work inside is complete.\n\nPaul writes to a church still mid-process, and his confidence is not in their performance but in the One who started the work. God is not a hurried roaster. He does not abandon the bean at first crack. What He begins in you—the stirrings of faith, the slow dying to self, the quiet reshaping of desires—He carries to completion. That means your unfinishedness today is not failure; it is the roast in progress. The heat you feel is not punishment but formation.\n\nSo practice the patience of the roaster. Notice the small changes: a little more tenderness, a quicker apology, a longer prayer. Don't demand the finished cup from a bean still on the drum. And don't compare your roast to someone else's—God times each one with care. The aroma He is drawing out of your life will smell like Christ, and it cannot be rushed.\n\n## Prayer\n\nFather, thank You for beginning this good work in us. Give us patience with Your slow process, trust in Your faithful hands, and eyes to see the aroma You are drawing out. Finish what You started, for Your glory. Amen.\n\n## One-Line Application\n\nTrust the Roaster today; He is not finished with you yet.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
