@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2027-01-01",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 272,
+  "theme": "coffee",
+  "content_markdown": "# Slow Extraction, Rich Grace\n\n## Scripture\n\n\"Let your speech always be gracious, seasoned with salt, so that you may know how you ought to answer each person.\" — Colossians 4:6 (ESV)\n\n## Reflection\n\nGood coffee cannot be rushed. Water poured too fast over the grounds leaves a thin, sour cup—the flavor never has time to develop. The best pour-over rewards patience: a slow bloom, a steady spiral, water meeting grounds long enough to draw out what is sweet and rich.\n\nOur words work the same way. Scripture tells us to season our speech with grace, and grace is rarely fast. A hasty reply, like a rushed extraction, pulls out only the harsh notes. But when we pause—when we let the Holy Spirit \"bloom\" our hearts before we speak—what comes out is warmer, deeper, more nourishing to the person across from us.\n\nConsider your morning ritual. You don't gulp the first pour. You watch, wait, and let the aroma rise. Discipleship asks the same of our conversations. Before answering a spouse, a coworker, a child, we can ask: *Am I pouring too fast?* The pause is not wasted time; it is the extraction of grace. Jesus listened before He spoke, and His words carried life. Today, let your speech be a slow, careful brew—patient, intentional, and full of the flavor of Christ.\n\n## Prayer\n\nFather, slow us down. Teach us to listen before we speak and to let Your grace steep in our hearts. May our words today be patient and kind, drawing out the best in others. In Jesus' name, amen.\n\n## One-Line Application\n\nPause before you speak—let grace brew slowly.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
