@@ -1,0 +1,22 @@
+{
+  "app": "HeBrews",
+  "date": "2027-01-02",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 500,
+  "temperature": 0.7,
+  "words": 285,
+  "theme": "coffee",
+  "content_markdown": "# Slow Brew, Deep Roots\n\n## Scripture\n\n\"But blessed is the one who trusts in the Lord, whose confidence is in him. They will be like a tree planted by the water that sends out its roots by the stream.\" — Jeremiah 17:7–8\n\n## Reflection\n\nGood coffee cannot be rushed. The beans are roasted slowly, the grounds are bloomed patiently, and the water passes through at just the right pace. Push it too fast and you get a bitter, hollow cup. The same is true of our walk with God. Jeremiah describes the blessed person as a tree planted by water—roots reaching deep, drawing from a stream that never runs dry. That kind of rootedness doesn't happen overnight. It grows through daily, unhurried time with the Lord: opening Scripture before the day demands your attention, praying while the kettle heats, letting truth steep in your heart the way grounds steep in water.\n\nWe live in a culture of instant everything—fast brews, quick answers, immediate results. But discipleship is a pour-over process, not a drive-through. God forms us slowly, through repetition and faithfulness, through mornings that feel ordinary. The aroma of a life rooted in Christ rises gradually, but it fills the whole room. Don't despise the slow work. The extraction of grace takes time, and the cup He is brewing in you is worth the wait. Trust the process. Trust the Roaster.\n\n## Prayer\n\nLord, teach us to slow down and root ourselves in You. Brew Your Word deeply into our hearts, and let our lives carry the aroma of Christ to everyone we meet. In Jesus' name, amen.\n\n## One-Line Application\n\nStart today with five unhurried minutes in God's Word before the rush begins.",
+  "meta": {
+    "version": "hebrews-coffee-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        250,
+        350
+      ],
+      "coffee_focus": true
+    }
+  }
+}
